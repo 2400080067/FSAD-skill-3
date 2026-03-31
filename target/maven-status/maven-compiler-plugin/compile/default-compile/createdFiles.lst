@@ -1,0 +1,3 @@
+com\example\hql\HQLExample.class
+com\example\hql\Student.class
+com\example\hql\HibernateUtil.class
